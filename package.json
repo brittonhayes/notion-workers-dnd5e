@@ -1,7 +1,8 @@
 {
 	"name": "notion-workers-dnd5e",
-	"version": "0.0.0",
-	"private": true,
+	"version": "0.1.0",
+	"description": "A Notion worker that gives your agents access to the D&D 5th Edition SRD",
+	"license": "MIT",
 	"scripts": {
 		"build": "tsc",
 		"check": "tsc --noEmit"
