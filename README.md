@@ -16,7 +16,7 @@ A [Notion worker](https://developers.notion.com/docs/workers) that gives your No
 | **lookupRule** | Conditions, skills, ability scores, damage types, and more | "stunned", "athletics" |
 | **lookupFeature** | Class features, feats, racial traits, and proficiencies | "action-surge-1-use", "grappler" |
 
-## Setup
+## Getting started
 
 Requires **Node >= 22** and the [`ntn` CLI](https://developers.notion.com/docs/workers).
 
@@ -25,33 +25,13 @@ npm install
 ntn login
 ```
 
-## Development
-
-Type-check the project:
-
-```sh
-npm run check
-```
-
-Run a tool locally:
+Type-check with `npm run check`. Run a tool locally:
 
 ```sh
 ntn workers exec lookupSpell --local -d '{"name": "fireball", "level": null, "school": null}'
 ```
 
-Run the full test suite:
-
-```sh
-bash test.sh
-```
-
-## Deploy
-
-```sh
-ntn workers deploy
-```
-
-After deploying, attach the worker to a Notion agent in your workspace. The nine tools will appear in the agent's tool list — ready for your players and DMs.
+Run all tools with `bash test.sh`. Deploy with `ntn workers deploy`, then attach the worker to a Notion agent in your workspace.
 
 ## Project structure
 
@@ -59,23 +39,9 @@ After deploying, attach the worker to a Notion agent in your workspace. The nine
 src/
   index.ts          # Worker entry point, registers all tools
   api.ts            # D&D 5e API client and helpers
-  tools/
-    spell.ts        # lookupSpell
-    monster.ts      # lookupMonster
-    class.ts        # lookupClass
-    race.ts         # lookupRace
-    background.ts   # lookupBackground
-    subclass.ts     # lookupSubclass
-    equipment.ts    # lookupEquipment
-    rule.ts         # lookupRule
-    feature.ts      # lookupFeature
+  tools/            # One file per tool (spell.ts, monster.ts, class.ts, etc.)
 ```
 
 ## Credits
 
-- [D&D 5e API](https://www.dnd5eapi.co) by the [5e-bits](https://github.com/5e-bits) community
-- Built with the [Notion Workers SDK](https://developers.notion.com/docs/workers)
-
-## License
-
-[MIT](LICENSE)
+[D&D 5e API](https://www.dnd5eapi.co) by [5e-bits](https://github.com/5e-bits) | Built with the [Notion Workers SDK](https://developers.notion.com/docs/workers) | [MIT](LICENSE)
