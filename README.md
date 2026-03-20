@@ -21,6 +21,7 @@ A [Notion worker](https://developers.notion.com/docs/workers) that gives your No
 Requires **Node >= 22** and the [`ntn` CLI](https://developers.notion.com/docs/workers).
 
 ```sh
+npm i -g ntn
 npm install
 ntn login
 ```
