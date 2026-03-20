@@ -43,6 +43,10 @@ src/
   tools/            # One file per tool (spell.ts, monster.ts, class.ts, etc.)
 ```
 
+## Example
+
+<img src=".github/fivey-bits.png" alt="Fivey Bits — a D&D librarian agent in Notion" width="400">
+
 ## Credits
 
 [D&D 5e API](https://www.dnd5eapi.co) by [5e-bits](https://github.com/5e-bits) | Built with the [Notion Workers SDK](https://developers.notion.com/docs/workers) | [MIT](LICENSE)
