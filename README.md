@@ -2,6 +2,8 @@
 
 A [Notion worker](https://developers.notion.com/docs/workers) that gives your Notion agents access to the D&D 5th Edition SRD. Ask your agent about spells, monsters, classes, equipment, rules, and more — powered by the [D&D 5e API](https://www.dnd5eapi.co).
 
+<img src=".github/fivey-bits-compressed.gif" alt="Fivey Bits Demo — a D&D librarian agent in Notion" width="500">
+
 ## Tools
 
 | Tool | Description | Example queries |
@@ -42,10 +44,6 @@ src/
   api.ts            # D&D 5e API client and helpers
   tools/            # One file per tool (spell.ts, monster.ts, class.ts, etc.)
 ```
-
-## Example
-
-<img src=".github/fivey-bits.png" alt="Fivey Bits — a D&D librarian agent in Notion" width="400">
 
 ## Credits
 
